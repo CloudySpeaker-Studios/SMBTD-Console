@@ -1,2 +1,10 @@
 #Compile with flags
+
 gcc main.c -o smbtd-console $(pkg-config --cflags --libs gtk4)
+
+#installs
+
+#gcc
+sudo pacman -S gcc
+#gtk4
+sudo pacman -S gtk4
