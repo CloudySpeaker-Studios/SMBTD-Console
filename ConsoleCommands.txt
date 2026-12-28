@@ -1,0 +1,2 @@
+#Compile with flags
+gcc main.c -o vengeance $(pkg-config --cflags --libs gtk4)
