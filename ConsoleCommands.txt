@@ -2,9 +2,14 @@
 
 gcc main.c -o smbtd-console $(pkg-config --cflags --libs gtk4)
 
+#run program
+
+./smbtd-console
+=========
 #installs
 
 #gcc
 sudo pacman -S gcc
+
 #gtk4
 sudo pacman -S gtk4
